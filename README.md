@@ -11,7 +11,7 @@
 ###
 - 🔭 I’m currently working on **Frontend**
 
-- 💬 Ask me about **a,c++,python,Javascript,SQL**  
+- 💬 Ask me about **a,c++,python,c,Javascript,SQL**  
 
 - 📫 How to reach me **vedantambigar1@gmail.com**
 
